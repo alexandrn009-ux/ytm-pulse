@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "YTM Pulse — Anti-Lag & Статистика",
+  "version": "1.0.0",
+  "description": "Ускорение YouTube Music и встроенная статистика прослушиваний в левом меню.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://music.youtube.com/*"],
+      "css": ["styles.css"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
